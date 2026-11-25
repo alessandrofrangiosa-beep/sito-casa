@@ -119,7 +119,7 @@ export function BookingModal({ open, onClose }: { open: boolean; onClose: () => 
     const pay = payment === "Mutuo" ? `Mutuo (${mortgage || "—"})` : payment || "—";
     return [
       `Buongiorno, sono ${name.trim() || "—"}.`,
-      `Vorrei prenotare una VISITA DAL VIVO dell'appartamento in ${PROPERTY.address}, Torre Annunziata (${PROPERTY.apartmentPrice} + ${PROPERTY.garagePrice} garage, in blocco ${PROPERTY.price} ${PROPERTY.priceNote}).`,
+      `Vorrei prenotare una VISITA DAL VIVO dell'appartamento in ${PROPERTY.address}, Torre Annunziata (${PROPERTY.apartmentPrice} + ${PROPERTY.garagePrice} garage, in blocco ${PROPERTY.price}).`,
       "",
       "✅ Ho visionato le foto, la planimetria 3D e le Info Utili del sito",
       `💶 Modalità di acquisto: ${pay}`,

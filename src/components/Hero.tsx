@@ -47,14 +47,11 @@ export function Hero() {
               <p className="text-[2rem] max-[340px]:text-[1.7rem] font-extrabold leading-none tracking-tight text-ink tabular-nums sm:text-5xl">
                 {PROPERTY.apartmentPrice}
               </p>
-              <span className="inline-flex items-center rounded-full border border-primary/20 bg-primary-soft px-2.5 py-0.5 text-[13px] font-semibold text-primary sm:text-sm">
-                Trattabile
-              </span>
             </div>
             <p className="mt-1.5 text-[14.5px] leading-snug text-slate-ink max-[340px]:text-[12.5px] sm:text-base">
               <strong className="font-semibold text-ink tabular-nums">+ {PROPERTY.garagePrice}</strong> garage privato{" "}
               <span className="whitespace-nowrap">
-                (vendita in blocco: <span className="tabular-nums">{PROPERTY.price}</span> {PROPERTY.priceNote})
+                (vendita in blocco: <span className="tabular-nums">{PROPERTY.price}</span>)
               </span>
             </p>
             {/* Card della rata media del mutuo (stessi parametri del calcolatore) con il link al dettaglio dei risparmi */}

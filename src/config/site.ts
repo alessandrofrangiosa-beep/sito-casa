@@ -22,7 +22,6 @@ export const PROPERTY = {
   apartmentPrice: "€\u00a0225.000",
   /** Prezzo del garage privato */
   garagePrice: "€\u00a025.000",
-  priceNote: "trattabili",
   agencySavings: "€\u00a07.500 – €\u00a010.000",
   /** Spese mensili */
   monthlyCosts: {

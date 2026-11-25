@@ -173,7 +173,7 @@ export function InfoDrawer({
                 <Row label="Appartamento (quadrilocale 140 m² + 2 balconi)">{PROPERTY.apartmentPrice}</Row>
                 <Row label="Garage privato">{PROPERTY.garagePrice}</Row>
                 <Row label="Vendita congiunta">
-                  {PROPERTY.price} {PROPERTY.priceNote}
+                  {PROPERTY.price}
                 </Row>
                 <Row label="Commissioni d&apos;agenzia">
                   <span className="text-primary">0%</span>
@@ -182,7 +182,7 @@ export function InfoDrawer({
             </Card>
             <ul className="space-y-3">
               <Bullet>
-                Vendita congiunta di appartamento e garage: <strong>{PROPERTY.price} {PROPERTY.priceNote}</strong>.
+                Vendita congiunta di appartamento e garage: <strong>{PROPERTY.price}</strong>.
               </Bullet>
               <Bullet>Trattativa diretta con i proprietari, senza intermediari: 0% commissioni d&apos;agenzia.</Bullet>
             </ul>
