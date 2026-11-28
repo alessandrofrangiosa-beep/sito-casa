@@ -8,11 +8,11 @@ export const PROPERTY = {
   address: "Via Vittorio Veneto 390",
   city: "Torre Annunziata (NA)",
   floor: "6° piano di 10 con ascensore",
-  /** Superficie catastale da visura (Agenzia Entrate, 15/11/2026): 140 m², 136 m² escluse aree scoperte */
-  sqm: 140,
+  /** Superficie catastale da visura (Agenzia Entrate, 15/11/2026): 148 m², 136 m² escluse aree scoperte */
+  sqm: 148,
   /** Dati catastali ufficiali (visura del 15/11/2026) */
   catasto: {
-    appartamento: { categoria: "A/2", classe: 6, vani: "6,0", superficie: "140 m² (136 m² esclusi i balconi)", rendita: "€\u00a0480,30" },
+    appartamento: { categoria: "A/2", classe: 6, vani: "6,0", superficie: "148 m² (136 m² esclusi i balconi)", rendita: "€\u00a0480,30" },
     garage: { categoria: "C/6", classe: 2, superficie: "15 m²", piano: "S1 (seminterrato)", rendita: "€\u00a050,35" },
     renditaTotale: "€\u00a0530,65",
   },
